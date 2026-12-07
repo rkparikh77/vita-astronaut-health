@@ -1,10 +1,20 @@
-# VITA — Vital Indicators & Telemetry for Astronauts
+# vita-astronaut-health: Astronaut Health Monitoring on Real NASA Data (NASA Space Apps 2026)
+
+**Space-medicine software for long-duration missions: real-time physiological telemetry, on-device signal processing and an AI copilot with tool use, built on real NASA open science data (OSDR, Inspiration4).**
 
 NASA Space Apps Challenge 2026 · **Create Health Monitoring Software for Astronauts on Space Missions**
 
 VITA helps astronauts on long missions check their own health: log measurements on a daily protocol,
 see status at a glance on an interactive body map, understand what each number means in space, and
 know exactly what to do next and who to call, given how far they are from Earth.
+
+## At a glance
+
+- **Real NASA data:** Inspiration4 clinical panels (118 analytes x 4 crew x 7 timepoints, NASA OSDR) with FDR-corrected statistics.
+- **Live telemetry:** 250 Hz ECG / pleth / respiration display with beat-to-beat HRV and on-device arrhythmia and desaturation detection; Web Bluetooth heart-rate straps.
+- **On-device vitals:** heart rate from the phone camera (remote photoplethysmography, rPPG).
+- **AI copilot:** LLM agent with 9 tools over live mission data, labelling what is real, simulated or modeled.
+- **Comms-delay-aware escalation** from ISS to Mars, and a 3D habitat emergency simulator.
 
 ## Highlights
 
